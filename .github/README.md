@@ -11,7 +11,7 @@
 <img src="https://raw.githubusercontent.com/n0tmar/n0tmar/master/.github/assets/title-works.svg?v=2" width="100%" alt="Selected Work" />
 
 <a href="https://github.com/n0tmar/sharp"><img src="https://raw.githubusercontent.com/n0tmar/n0tmar/master/.github/assets/card-sharp.svg?v=2" width="49%" alt="Sharp" /></a>
-<a href="https://github.com/n0tmar/steamar"><img src="https://raw.githubusercontent.com/n0tmar/n0tmar/master/.github/assets/card-steamar.svg?v=2" width="49%" alt="SteaMar" /></a>
+<a href="https://github.com/n0tmar/PrayerTray"><img src="https://raw.githubusercontent.com/n0tmar/n0tmar/master/.github/assets/card-prayertray.svg?v=2" width="49%" alt="PrayerTray" /></a>
 
 <br /><br />
 
