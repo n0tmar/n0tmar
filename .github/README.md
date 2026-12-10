@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://omaralhami.com"><img src="https://raw.githubusercontent.com/n0tmar/n0tmar/master/.github/assets/hero.svg?v=2" width="100%" alt="mar" /></a>
+<a href="https://omaralhami.com"><img src="https://raw.githubusercontent.com/n0tmar/n0tmar/master/.github/assets/hero.svg?v=3" width="100%" alt="mar" /></a>
 
 <img src="https://raw.githubusercontent.com/n0tmar/n0tmar/master/.github/assets/title-spotlight.svg?v=2" width="100%" alt="Spotlight" />
 
