@@ -22,7 +22,7 @@
 </g>
 <rect x="0.5" y="0.5" width="599" height="169" rx="14" fill="none" stroke="#2a2a2a"/>
 <text x="40" y="58" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#ffffff">README Generator</text>
-<text x="560" y="52" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'SF Mono', monospace" font-size="13" fill="#ffffff" opacity="0.85">03</text>
+<text x="560" y="52" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'SF Mono', monospace" font-size="13" fill="#ffffff" opacity="0.85">04</text>
 <text x="40" y="98" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" fill="#9a9a9a">Build a polished GitHub profile README with templates,</text><text x="40" y="122" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" fill="#9a9a9a">live preview, and easy copy-paste.</text>
 <circle cx="45" cy="143" r="5" fill="#f1e05a"/><text x="56" y="148" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" fill="#b0b0b0">JavaScript</text>
 <text x="560" y="148" text-anchor="end" font-family="'Yu Gothic UI', 'Hiragino Sans', 'Noto Sans JP', 'Meiryo', sans-serif" font-size="12" letter-spacing="3" fill="#9a9a9a" opacity="0.7">ウェブ</text>
