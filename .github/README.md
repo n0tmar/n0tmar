@@ -2,8 +2,6 @@
 
 <a href="https://omaralhami.com"><img src="https://raw.githubusercontent.com/n0tmar/n0tmar/master/.github/assets/hero.svg" width="100%" alt="mar" /></a>
 
-<img src="https://count.getloli.com/get/@:n0tmar?theme=moebooru" alt="Profile views" />
-
 <img src="https://raw.githubusercontent.com/n0tmar/n0tmar/master/.github/assets/title-spotlight.svg" width="100%" alt="Spotlight" />
 
 <a href="https://github.com/n0tmar/steamar"><img src="https://raw.githubusercontent.com/n0tmar/n0tmar/master/.github/assets/spotlight.svg" width="100%" alt="SteaMar" /></a>
