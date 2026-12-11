@@ -3,7 +3,7 @@ import sys
 import urllib.request
 from datetime import date
 
-USER = "n0tmar"
+USER = "marotherwise"
 OUT = sys.argv[1] if len(sys.argv) > 1 else "assets/activity.svg"
 
 SANS = "'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif"
